@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { useI18n } from '../i18n/I18nProvider';
 import Seo from '../components/Seo';
+import { siteConfig } from '../config/site';
 
 const Home = () => {
   const { t } = useI18n();
@@ -35,9 +36,12 @@ const Home = () => {
               className="h-24 md:h-32 lg:h-40 w-auto mx-auto transition-transform duration-300 hover:scale-105"
             />
           </div>
-          <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-yellow-100 mb-6">
+          <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-yellow-100 mb-4">
             {t('home.hero.title')}
           </h1>
+          <p className="text-xl md:text-2xl text-yellow-300 font-semibold mb-6 max-w-3xl mx-auto">
+            {siteConfig.slogan}
+          </p>
           <p className="text-xl md:text-2xl text-yellow-300 mb-8 max-w-3xl mx-auto">
             {t('home.hero.subtitle')}
           </p>

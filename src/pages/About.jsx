@@ -129,6 +129,52 @@ const About = () => {
         </div>
       </section>
 
+      {/* Experience Section */}
+      <section className="py-20 bg-gray-900">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl md:text-4xl font-bold text-yellow-100 mb-4">
+              {t('about.experience.title')}
+            </h2>
+            <p className="text-xl text-yellow-300 max-w-3xl mx-auto">
+              {t('about.experience.subtitle')}
+            </p>
+          </div>
+          
+          <div className="card">
+            <p className="text-yellow-300 leading-relaxed mb-6">
+              {t('about.experience.intro')}
+            </p>
+            
+            <p className="text-yellow-300 leading-relaxed mb-6">
+              {t('about.experience.excellence')}
+            </p>
+            
+            <h3 className="text-xl font-semibold text-yellow-100 mb-4">
+              {t('about.experience.missions.title')}
+            </h3>
+            <ul className="list-disc list-inside space-y-3 mb-6 text-yellow-300">
+              <li>{t('about.experience.missions.may20')}</li>
+              <li>{t('about.experience.missions.diplomatic')}</li>
+              <li>{t('about.experience.missions.events')}</li>
+              <li>{t('about.experience.missions.can')}</li>
+            </ul>
+            
+            <p className="text-yellow-300 leading-relaxed mb-6">
+              {t('about.experience.deployment')}
+            </p>
+            
+            <p className="text-yellow-300 leading-relaxed mb-6">
+              {t('about.experience.synergy')}
+            </p>
+            
+            <p className="text-yellow-300 leading-relaxed font-semibold">
+              {t('about.experience.conclusion')}
+            </p>
+          </div>
+        </div>
+      </section>
+
       {/* CTA Section */}
       <section className="py-20 bg-gray-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">

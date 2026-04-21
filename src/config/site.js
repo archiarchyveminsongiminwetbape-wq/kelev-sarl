@@ -2,6 +2,7 @@ export const siteConfig = {
   // Site Information
   name: 'Kelev Security SARL',
   description: 'Solutions de sécurité professionnelles',
+  slogan: 'Plus qu\'un service, un engagement de sécurité',
   url: 'https://kelev-security.fr',
   
   // Contact Information
@@ -60,6 +61,7 @@ export const siteConfig = {
     { name: 'home', href: '/' },
     { name: 'services', href: '/services' },
     { name: 'blog', href: '/blog' },
+    { name: 'gallery', href: '/gallery' },
     { name: 'contact', href: '/contact' }
   ],
   

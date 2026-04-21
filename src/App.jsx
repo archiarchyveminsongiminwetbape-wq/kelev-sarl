@@ -13,6 +13,7 @@ import Contact from './pages/Contact';
 import Legal from './pages/Legal';
 import Privacy from './pages/Privacy';
 import Terms from './pages/Terms';
+import Gallery from './pages/Gallery';
 import ThankYou from './pages/ThankYou';
 import NotFound from './pages/NotFound';
 import './index.css';
@@ -32,6 +33,7 @@ function App() {
                 <Route path="/blog" element={<Blog />} />
                 <Route path="/blog/article/:slug" element={<Article />} />
                 <Route path="/contact" element={<Contact />} />
+                <Route path="/gallery" element={<Gallery />} />
                 <Route path="/legal" element={<Legal />} />
                 <Route path="/privacy" element={<Privacy />} />
                 <Route path="/terms" element={<Terms />} />

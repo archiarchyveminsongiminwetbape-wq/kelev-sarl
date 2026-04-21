@@ -5,9 +5,15 @@ export const translations = {
       home: 'Accueil',
       services: 'Services',
       blog: 'Blog',
+      gallery: 'Galerie',
       contact: 'Contact',
-      quote: 'Demander un devis',
+      quote: 'Devis',
       language: 'Langue'
+    },
+    
+    // Common
+    common: {
+      slogan: 'Plus qu\'un service, un engagement de sécurité'
     },
     
     // SEO
@@ -27,6 +33,10 @@ export const translations = {
       contact: {
         title: 'Contact - Kelev Security SARL',
         description: 'Contactez-nous pour un devis personnalisé ou toute question sur nos services.'
+      },
+      gallery: {
+        title: 'Galerie - Kelev Security SARL',
+        description: 'Découvrez nos missions de sécurité et opérations sur le terrain à travers notre galerie photo.'
       },
       thankYou: {
         title: 'Merci - Kelev Security SARL',
@@ -245,6 +255,33 @@ export const translations = {
         subtitle: 'Contactez-nous dès aujourd\'hui pour discuter de vos besoins en sécurité',
         contact: 'Nous Contacter',
         services: 'Nos Services'
+      },
+      experience: {
+        title: 'Notre Expérience',
+        subtitle: 'Acteur de référence en sécurité privée à haute valeur stratégique',
+        intro: 'KELEV SECURITY SARL se positionne comme un acteur de référence en matière de sécurité privée à haute valeur stratégique, en intervenant dans des environnements sensibles aux côtés d\'institutions nationales et d\'événements d\'envergure internationale.',
+        excellence: 'Forte d\'une culture d\'excellence opérationnelle, de discrétion absolue et d\'une parfaite maîtrise des dispositifs complexes, notre société a eu l\'honneur de contribuer à la sécurisation de missions à forts enjeux.',
+        missions: {
+          title: 'Missions d\'envergure',
+          may20: 'Les célébrations officielles de la Fête Nationale du 20 mai, en coordination avec la Police Nationale, la Gendarmerie Nationale et les Forces Armées',
+          diplomatic: 'Des dispositifs de sécurité au sein de représentations diplomatiques, répondant aux standards élevés de sûreté et de confidentialité',
+          events: 'Des événements institutionnels et économiques majeurs tels que PROMOTE et Yaoundé en Fête (YAFE)',
+          can: 'La Coupe d\'Afrique des Nations (CAN) organisée au Cameroun, mobilisant des dispositifs sécuritaires de niveau international'
+        },
+        deployment: 'Dans ces contextes exigeants, KELEV SECURITY SARL déploie des solutions intégrées, alliant ressources humaines hautement qualifiées et capacités cynophiles spécialisées, afin d\'assurer des missions de prévention, de détection, de contrôle et de sécurisation globale.',
+        synergy: 'Notre capacité à évoluer en parfaite synergie avec les forces étatiques et les organisations internationales témoigne de notre professionnalisme, de notre fiabilité et de notre engagement envers les standards les plus élevés du secteur.',
+        conclusion: 'KELEV SECURITY SARL s\'impose ainsi comme un partenaire stratégique de premier plan pour les opérations de sécurité nécessitant rigueur, expertise et excellence. Choisir KELEV SECURITY, c\'est faire le choix d\'un partenaire expérimenté, engagé et orienté résultats.'
+      }
+    },
+    
+    // Gallery Page
+    gallery: {
+      title: 'Notre Galerie',
+      subtitle: 'Découvrez nos missions et opérations de sécurité sur le terrain',
+      image: 'Opération de sécurité',
+      cta: {
+        text: 'Ces photos illustrent notre expertise et notre engagement sur le terrain. Contactez-nous pour en savoir plus sur nos services.',
+        button: 'Nous Contacter'
       }
     },
     
@@ -447,9 +484,15 @@ export const translations = {
       home: 'Home',
       services: 'Services',
       blog: 'Blog',
+      gallery: 'Gallery',
       contact: 'Contact',
       quote: 'Get a Quote',
       language: 'Language'
+    },
+    
+    // Common
+    common: {
+      slogan: 'More than a service, a security commitment'
     },
     
     // SEO
@@ -469,6 +512,10 @@ export const translations = {
       contact: {
         title: 'Contact - Kelev Security SARL',
         description: 'Contact us for a personalized quote or any questions about our services.'
+      },
+      gallery: {
+        title: 'Gallery - Kelev Security SARL',
+        description: 'Discover our security missions and field operations through our photo gallery.'
       },
       legal: {
         title: 'Legal Notice - Kelev Security SARL',
@@ -699,6 +746,33 @@ export const translations = {
         subtitle: 'Contact us today to discuss your security needs',
         contact: 'Contact Us',
         services: 'Our Services'
+      },
+      experience: {
+        title: 'Our Experience',
+        subtitle: 'A leading player in high-value strategic private security',
+        intro: 'KELEV SECURITY SARL positions itself as a leading player in high-value strategic private security, operating in sensitive environments alongside national institutions and international-scale events.',
+        excellence: 'With a culture of operational excellence, absolute discretion and perfect mastery of complex systems, our company has had the honor of contributing to the security of high-stakes missions.',
+        missions: {
+          title: 'Major Missions',
+          may20: 'Official celebrations of the National Day on May 20, in coordination with the National Police, National Gendarmerie and Armed Forces',
+          diplomatic: 'Security systems within diplomatic representations, meeting high standards of safety and confidentiality',
+          events: 'Major institutional and economic events such as PROMOTE and Yaoundé en Fête (YAFE)',
+          can: 'The African Cup of Nations (CAN) organized in Cameroon, mobilizing international-level security systems'
+        },
+        deployment: 'In these demanding contexts, KELEV SECURITY SARL deploys integrated solutions, combining highly qualified human resources and specialized canine capabilities to ensure prevention, detection, control and overall security missions.',
+        synergy: 'Our ability to operate in perfect synergy with state forces and international organizations demonstrates our professionalism, reliability and commitment to the highest standards in the sector.',
+        conclusion: 'KELEV SECURITY SARL thus establishes itself as a leading strategic partner for security operations requiring rigor, expertise and excellence. Choosing KELEV SECURITY means choosing an experienced, committed and results-oriented partner.'
+      }
+    },
+    
+    // Gallery Page
+    gallery: {
+      title: 'Our Gallery',
+      subtitle: 'Discover our security missions and field operations',
+      image: 'Security Operation',
+      cta: {
+        text: 'These photos illustrate our expertise and commitment in the field. Contact us to learn more about our services.',
+        button: 'Contact Us'
       }
     },
     
