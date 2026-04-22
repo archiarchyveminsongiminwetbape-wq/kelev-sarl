@@ -33,7 +33,7 @@ const Home = () => {
             <img 
               src="/logo.png" 
               alt="KSS - Kelev Security Services"
-              className="h-24 md:h-32 lg:h-40 w-auto mx-auto transition-transform duration-300 hover:scale-105"
+              className="h-32 md:h-40 lg:h-48 w-auto mx-auto transition-transform duration-300 hover:scale-105"
             />
           </div>
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-yellow-100 mb-4">

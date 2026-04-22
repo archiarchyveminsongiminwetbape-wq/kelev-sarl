@@ -61,7 +61,6 @@ export const siteConfig = {
     { name: 'home', href: '/' },
     { name: 'services', href: '/services' },
     { name: 'blog', href: '/blog' },
-    { name: 'gallery', href: '/gallery' },
     { name: 'contact', href: '/contact' }
   ],
   
